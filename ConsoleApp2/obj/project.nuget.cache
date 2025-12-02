@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "dgSpecHash": "L1BF7zIXbe0=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\влад\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\влад\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\влад\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\влад\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\влад\\source\\repos\\FractionLibrary\\FractionLibrary.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "filePath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "libraryId": "C:\\Users\\влад\\source\\repos\\FractionLibrary\\FractionLibrary.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\влад\\source\\repos\\LeapYearChecker\\LeapYearChecker.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "filePath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "libraryId": "C:\\Users\\влад\\source\\repos\\LeapYearChecker\\LeapYearChecker.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\влад\\source\\repos\\MessageDisplay\\MessageDisplay.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "filePath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "libraryId": "C:\\Users\\влад\\source\\repos\\MessageDisplay\\MessageDisplay.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\влад\\source\\repos\\MathOperations\\MathOperations.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "filePath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "libraryId": "C:\\Users\\влад\\source\\repos\\MathOperations\\MathOperations.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\влад\\source\\repos\\NumberOperations\\NumberOperations.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "filePath": "C:\\Users\\влад\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj",
+      "libraryId": "C:\\Users\\влад\\source\\repos\\NumberOperations\\NumberOperations.csproj",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}
